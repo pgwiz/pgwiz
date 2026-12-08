@@ -1,6 +1,6 @@
 # ⚡ pgwiz
 
-> *"The best database is the one that fits your access patterns."*
+> *"Schema design is domain modeling. Take it seriously."*
 > — **Anonymous**
 
 ---
@@ -9,11 +9,11 @@
 
 | | |
 |---|---|
-| **Timestamp** | `2026-12-07 21:00:07 UTC` |
+| **Timestamp** | `2026-12-08 09:00:06 UTC` |
 | **Status** | ✅ Live |
 | **Trigger** | ☕ coffee |
-| **Message** | `pgwiz: still in the building.` |
-| **Quote #** | 341 / 900 |
+| **Message** | `pgwiz: checked in.` |
+| **Quote #** | 342 / 900 |
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Date (UTC) | Status |
 |---|---|
-| 2026-12-07 | ✅ |
+| 2026-12-08 | ✅ |
 
 ---
 
