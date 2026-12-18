@@ -1,6 +1,6 @@
 # ⚡ pgwiz
 
-> *"RAG: when your LLM needs to do its homework first."*
+> *"Embeddings: turning meaning into numbers, numbers into understanding."*
 > — **Anonymous**
 
 ---
@@ -9,11 +9,11 @@
 
 | | |
 |---|---|
-| **Timestamp** | `2026-12-17 21:00:05 UTC` |
+| **Timestamp** | `2026-12-18 09:00:06 UTC` |
 | **Status** | ✅ Live |
 | **Trigger** | ☕ coffee |
-| **Message** | `☕ another day, another push.` |
-| **Quote #** | 351 / 900 |
+| **Message** | `deployed by coffee.` |
+| **Quote #** | 352 / 900 |
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Date (UTC) | Status |
 |---|---|
-| 2026-12-17 | ✅ |
+| 2026-12-18 | ✅ |
 
 ---
 
